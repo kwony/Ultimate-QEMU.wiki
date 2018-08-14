@@ -4,7 +4,7 @@
 git clone git@github.com:qemu/qemu.git
 cd qemu
 ```
-2. Configure QEMU source code. There is a number of option you can use in QEMU. 
+2. Configure QEMU source code. There is a number of option you can use in QEMU. If you want to see more, <https://github.com/kwony/Ultimate-QEMU/wiki/QEMU-config-options>
 ```
 ./configre --target-list=x86_64-softmmu --enable-debug --enable-vnc
 ```
